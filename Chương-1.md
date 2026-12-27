@@ -15,3 +15,9 @@ Người nọ thì quay lại cuộc sống du học ở một quốc gia xa xô
 Tôi chất vấn bản thân tại sao mình không lựa chọn như thế.
 Tôi không cảm thấy vui với lựa chọn của mình và tôi có thể đặt ra hàng trăm lý do cho việc đó.
 Mà thôi đôi lúc tôi chỉ nghĩ bân quơ như thế.
+Rồi một ngày khác tại chỗ làm suy nghĩ khác lại xuất hiện.
+Có lúc là những bài học giác ngộ về cuộc sống mà tôi chỉ dám nghĩ đến mà không nói ra miệng.
+Vũ trụ đôi khi đưa những sự kiện mà không ai ngờ đến với ta theo cách lạ thường.
+Tôi tin chấp nhận nó đồng nghĩa với việc mình đang sống.
+Tôi tin là thế ...
+
