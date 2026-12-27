@@ -1,4 +1,4 @@
-#Vô vị
+Vô vị
 
 Từ lúc nào việc trải nghiệm điều mới đã trở nên tầm thường, trước khi tôi nhận ra nó đã như vậy rồi. 
 Một buổi sáng thứ năm, tôi thức dậy trên giường và nghĩ về công việc mới mà mình đã dành hàng tháng để nhận được. Tôi không nhớ nổi tại sao mình rơi vào tình cảnh như bây giờ.
