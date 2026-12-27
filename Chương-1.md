@@ -27,5 +27,7 @@ Vũ trụ đôi khi đưa những sự kiện mà không ai ngờ đến với t
 Tôi tin là thế ...
 
 Những người đồng nghiệp tôi vẫn hay nói với tôi hãy ăn chậm lại để tận hưởng bữa trưa. Không phải việc ăn nhanh là sở thích của tôi hay gì, đằng sau nó là một câu chuyện đáng quên.
+
 Hồi là học sinh cấp một, tôi không tài nào nuốt nổi những món ăn mà bà cô giúp việc nấu chọn, khi ấy tôi vẫn được đút cho. Đến bây giờ tôi không hiểu tại sao đến lớp 3 tôi vẫn được đút cho ăn.
-Đến lớp 4, những lớp học thêm bắt đầu xuất hiện sau giờ học trên trường. Tôi tan học lúc 4 giờ 30, vội vã về nhà tắm và ăn chiều cho kịp đi học thêm. Giờ giấc của tôi được nắm bởi bà giúp việc. Việc đi trễ là không được phép, những món thịt nhai không đứt nổi nằm trong miệng tôi nửa giờ đồng hồ. Sau đó, là những cú tát ... Nó đã rơi vãi khắp trên nhà. Mình phải làm gì đó! 
+
+Đến lớp 4, những lớp học thêm bắt đầu xuất hiện sau giờ học trên trường. Tôi tan học lúc 4 giờ 30, vội vã về nhà tắm và ăn chiều cho kịp đi học thêm. Giờ giấc của tôi được nắm bởi bà giúp việc. Việc đi trễ là không được phép, những món thịt nhai không đứt nổi nằm trong miệng tôi nửa giờ đồng hồ. Sau đó, là những cú tát ... Nó đã rơi vãi khắp trên nhà. Mình phải làm gì đó!
